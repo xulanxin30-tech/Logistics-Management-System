@@ -1,0 +1,33 @@
+﻿
+> logistics-frontend@0.0.0 test
+> tsc -p tsconfig.test.json && tsx --tsconfig tsconfig.app.json --test tests/*.test.ts
+
+鈻?request layer
+  鉁?returns the parsed payload for a successful JSON response (2.4479ms)
+  鉁?signs out and redirects when a protected endpoint returns a non-JSON 401 (0.5117ms)
+  鉁?keeps the backend error message for a rejected sign-in (0.2264ms)
+  鉁?keeps a newer session when a request made with the old token returns 401 (0.2423ms)
+  鉁?reports an HTTP error instead of throwing a JSON parse error on a bad gateway (0.2332ms)
+  鉁?rejects a successful data response with a missing or malformed JSON payload (0.2602ms)
+  鉁?reports a missing payload when a catalogue request returns no content (0.2222ms)
+  鉁?maps a network failure to a connection error (0.2038ms)
+鉁?request layer (5.3801ms)
+鈻?timestamp formatting
+  鉁?displays UTC timestamps correctly in a non-UTC timezone (47.7179ms)
+  鉁?respects an explicit timezone offset (0.2133ms)
+鉁?timestamp formatting (48.0552ms)
+鈻?React API against the shared Python/SQLite backend
+  鉁?uses a SQLite user, preserves invalid-login errors and does not redirect on bad credentials (206.1359ms)
+  鉁?lists real inventory and every item on the seeded shipment (4.9974ms)
+  鉁?creates a waybill, deducts stock, patches status, and persists both across restart (314.8062ms)
+  鉁?rejects malformed or insufficient-stock creates without partially writing data (19.4688ms)
+  鉁?does not oversell when two clients try to consume the same remaining stock (11.8445ms)
+鉁?React API against the shared Python/SQLite backend (1327.8371ms)
+鈩?tests 15
+鈩?suites 3
+鈩?pass 15
+鈩?fail 0
+鈩?cancelled 0
+鈩?skipped 0
+鈩?todo 0
+鈩?duration_ms 1747.3852

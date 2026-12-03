@@ -1,0 +1,11 @@
+﻿PASS  rebuild from schema.sql in an empty directory
+PASS  schema version is 2
+PASS  frozen table inventory (6)
+PASS  frozen index inventory (7)
+PASS  frozen trigger inventory (1)
+PASS  frozen view inventory (1)
+PASS  seed row counts match all six tables
+PASS  TECH-WM-001 starts with 120 units
+PASS  both migrations preserved the schema, rows and user_version
+PASS  all twelve integrity checks passed (C1-C12)
+RESULT: PASS - schema is frozen and rebuilds cleanly
