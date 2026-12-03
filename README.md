@@ -2,7 +2,7 @@
 
 A full-stack logistics MVP for managing inventory, shipments, waybills and delivery status.
 
-**Stack:** React, TypeScript, Vite, Python standard library, SQLite, Docker, GitHub Actions.
+**Stack:** React, TypeScript, Vite, Python standard library, SQLite, Docker, GitHub Actions workflow template.
 
 ## Features
 
@@ -88,6 +88,8 @@ py -3 -m unittest discover -s tests/windows -v
 
 Latest recorded results: 99 Python tests, 15 frontend tests, 7 Windows startup tests, lint and production build passed.
 
+The CI template is stored at `docs/ci-workflow.yml.disabled`. Move it to `.github/workflows/ci.yml` to enable GitHub Actions.
+
 ## Project structure
 
 | Path | Purpose |
@@ -97,7 +99,7 @@ Latest recorded results: 99 Python tests, 15 frontend tests, 7 Windows startup t
 | `database/` | SQLite schema, migration, backup and verification tools |
 | `tests/` | Backend, database and startup tests |
 | `docs/` | Architecture, API contract, user stories, wireframes and test evidence |
-| `.github/workflows/` | CI for tests, lint, build and Docker health check |
+| `docs/ci-workflow.yml.disabled` | CI template for tests, lint, build and Docker health check |
 
 ## Documentation
 
